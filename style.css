@@ -1,0 +1,582 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.topbar {
+  height: 80px;
+  background-color: black;
+}
+
+.topbar .inner {
+  display: flex;
+}
+.inner {
+  position: relative;
+  width: 1680px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 800px;
+  font-family: 'hepta-slab', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+  color: white;
+  padding-top: 10px;
+  margin-left: 137px;
+}
+
+.menu {
+  display: flex;
+}
+
+.menu a {
+  font-family: 'Gobold', sans-serif;
+  font-size: 20px;
+  color: white;
+  padding-top: 25px;
+  margin-right: 150px;
+  text-decoration: none;
+}
+.menu a:hover {
+  color: #999999;
+}
+
+/* 첫번째 페이지 */
+.firstpage {
+  background-image: url(img_file/bg_1.png);
+  height: 800px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.firstpadge-logo {
+  font-family: 'hepta-slab', sans-serif;
+  font-size: 32px;
+  line-height: 43px;
+  color: white;
+  position: absolute;
+  padding-left: 989px;
+  padding-top: 438px;
+}
+
+.firstpage-line {
+  position: absolute;
+  top: 495px;
+  left: 989px;
+  width: 200px;
+  height: 1px;
+  background-color: white;
+}
+
+.firstpage-saying {
+  width: 402px;
+  height: 48px;
+  color: white;
+  position: absolute;
+  font-size: 20px;
+  padding-left: 985px;
+  padding-top: 507px;
+}
+.firstpage-caption {
+  width: 330px;
+  height: 21px;
+  font-family: 'Pretendard';
+  font-weight: 100;
+  font-size: 18px;
+  color: white;
+  position: absolute;
+  padding-left: 1350px;
+  padding-top: 756px;
+}
+/* 바이오그래피 페이지 */
+.biography_page {
+  position: relative;
+}
+
+.biography_bg {
+  background-image: url(img_file/bg_2.png);
+  height: 800px;
+  background-size: cover;
+  background-position: center;
+}
+.biography_ {
+  font-family: 'Gobold', sans-serif;
+  font-size: 40px;
+  color: white;
+  padding-left: 154px;
+  padding-top: 55px;
+  position: absolute;
+}
+
+.biography-logo {
+  font-family: 'hepta-slab', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  position: absolute;
+  padding-left: 751px;
+  padding-top: 234px;
+}
+
+.biography-txt {
+  font-family: 'hepta-slab', sans-serif;
+  font-size: 16px;
+  color: white;
+  position: absolute;
+  padding-left: 751px;
+  padding-top: 284px;
+}
+.biography-txt_1 {
+  width: 605px;
+  height: 175px;
+  font-family: 'Pretendard';
+  font-size: 20px;
+  color: white;
+  line-height: 35px;
+  padding-left: 748px;
+  padding-top: 317px;
+}
+
+.biography-caption {
+  width: 458px;
+  height: 21px;
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 18px;
+  color: white;
+  font-weight: 100;
+  padding-left: 1220px;
+  padding-top: 280px;
+}
+
+.profile_img {
+  background-image: url(img_file/profile.png);
+  background-size: cover;
+  background-position: center;
+  height: 540px;
+  width: 540px;
+  position: absolute;
+  top: 137px;
+  left: 154px;
+}
+
+.galleries {
+  height: 2061px;
+  background-color: #121212;
+  display: flex;
+  position: relative;
+}
+
+.galleries .inner {
+  display: flex;
+}
+
+.gallery_1 {
+  background-image: url(img_file/gallery_1.png);
+  background-size: cover;
+  background-position: center;
+  height: 565px;
+  width: 419px;
+  position: absolute;
+  top: 332px;
+  left: 59px;
+}
+
+.corner_portraits {
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: #848484;
+  letter-spacing: -2px;
+  width: 400px;
+  height: 38px;
+  position: absolute;
+  padding-left: 60px;
+  padding-top: 67px;
+}
+
+.Jascha_Heifetz {
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 500px;
+  padding-left: 60px;
+  padding-top: 105px;
+}
+
+.gallery_txt1 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 420px;
+  height: 76px;
+  position: absolute;
+  padding-left: 60px;
+  padding-top: 235px;
+}
+
+.gallery_2 {
+  background-image: url(img_file/gallery_2.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 355px;
+  height: 604px;
+  left: 60px;
+  top: 1220px;
+}
+
+.truman_capote {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  padding-left: 60px;
+  padding-top: 975px;
+}
+
+.gallery_txt2 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 355px;
+  height: 95px;
+  position: absolute;
+  padding-left: 60px;
+  padding-top: 1107px;
+}
+
+.gallery_3 {
+  background-image: url(img_file/gallery_3.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 459px;
+  height: 182px;
+  top: 72px;
+  left: 630px;
+}
+
+.marcel_duchamp {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  padding-left: 630px;
+  padding-top: 271px;
+}
+
+.gallery_txt3 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 459px;
+  height: 114px;
+  position: absolute;
+  padding-left: 630px;
+  padding-top: 402px;
+}
+
+.gallery_4 {
+  background-image: url(img_file/gallery_4.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 432px;
+  height: 242px;
+  left: 630px;
+  top: 715px;
+}
+
+.Twelve {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  padding-left: 630px;
+  padding-top: 975px;
+}
+.gallery_txt4 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 432px;
+  height: 95px;
+  position: absolute;
+  padding-left: 630px;
+  padding-top: 1144px;
+}
+
+.gallery_5 {
+  background-image: url(img_file/gallery_5.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 355px;
+  height: 481px;
+  left: 1260px;
+  top: 72px;
+}
+
+.Vogue {
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: #848484;
+  letter-spacing: -2px;
+  width: 400px;
+  height: 38px;
+  position: absolute;
+  padding-left: 1260px;
+  padding-top: 563px;
+}
+
+.Jean {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  padding-left: 1260px;
+  padding-top: 601px;
+}
+
+.gallery_txt5 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 355px;
+  height: 95px;
+  position: absolute;
+  padding-left: 1260px;
+  padding-top: 726px;
+}
+
+.gallery_6 {
+  background-image: url(img_file/gallery_6.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 310px;
+  height: 434px;
+  left: 1260px;
+  top: 889px;
+}
+
+.Woman {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  padding-left: 1260px;
+  padding-top: 1342px;
+}
+
+.gallery_txt6 {
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 200;
+  color: white;
+  width: 310px;
+  height: 114px;
+  position: absolute;
+  padding-left: 1260px;
+  padding-top: 1466px;
+}
+
+.line1 {
+  position: absolute;
+  top: 72px;
+  left: 555px;
+  width: 1px;
+  height: 1900px;
+  background-color: white;
+}
+
+.line2 {
+  position: absolute;
+  top: 72px;
+  left: 1175px;
+  width: 1px;
+  height: 1900px;
+  background-color: white;
+}
+/* 전시회 페이지 */
+.exhibitions_page {
+  position: relative;
+}
+.exhibitions_bg {
+  background-image: url(img_file/bg_3.png);
+  height: 800px;
+  background-size: cover;
+  background-position: center;
+}
+
+.exh {
+  font-family: 'Gobold', sans-serif;
+  font-size: 40px;
+  color: white;
+  left: 150px;
+  top: 50px;
+  position: absolute;
+}
+
+.exhibitions_1 {
+  background-image: url(img_file/exhibition_1.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 279px;
+  height: 391px;
+  left: 150px;
+  top: 152px;
+}
+.exhibitions_2 {
+  background-image: url(img_file/exhibition_2.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 279px;
+  height: 391px;
+  left: 720px;
+  top: 152px;
+}
+
+.exhibitions_3 {
+  background-image: url(img_file/exhibition_3.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 279px;
+  height: 391px;
+  left: 1271px;
+  top: 152px;
+}
+
+.penn {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  left: 150px;
+  top: 586px;
+}
+
+.day_1 {
+  font-family: 'Pretendard';
+  font-size: 18px;
+  font-weight: 200;
+  color: white;
+  width: 307px;
+  height: 21px;
+  position: absolute;
+  left: 150px;
+  top: 550px;
+}
+
+.kin {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  left: 720px;
+  top: 586px;
+}
+
+.day_2 {
+  font-family: 'Pretendard';
+  font-size: 18px;
+  font-weight: 200;
+  color: white;
+  width: 307px;
+  height: 21px;
+  position: absolute;
+  left: 720px;
+  top: 550px;
+}
+
+.cen {
+  position: absolute;
+  font-family: 'Pretendard';
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  width: 400px;
+  left: 1271px;
+  top: 586px;
+}
+
+.day_3 {
+  font-family: 'Pretendard';
+  font-size: 18px;
+  font-weight: 200;
+  color: white;
+  width: 307px;
+  height: 21px;
+  position: absolute;
+  left: 1271px;
+  top: 550px;
+}
+
+.exh_line {
+  position: absolute;
+  background-color: white;
+}
+
+.exh_line1 {
+  top: 152px;
+  left: 447px;
+  width: 1px;
+  height: 181px;
+}
+
+.exh_line2 {
+  top: 365px;
+  left: 133px;
+  width: 1px;
+  height: 182px;
+}
+
+.exh_line3 {
+  top: 131px;
+  left: 756px;
+  width: 243px;
+  height: 1px;
+}
+
+.exh_line4 {
+  top: 152px;
+  left: 1251px;
+  width: 1px;
+  height: 181px;
+}
+
+.exh_line5 {
+  top: 365px;
+  left: 1568px;
+  width: 1px;
+  height: 182px;
+}
